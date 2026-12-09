@@ -1,46 +1,45 @@
-# Hai, saya Zaidan Idzharulhaq 👋
+# Hi, I'm Zaidan 👋
 
-Fresh Graduate S1 Teknik Informatika STMIK Mardira Indonesia dengan IPK 3.52/4.00 
+**Junior Web Developer** | Informatics Engineering Graduate (S1, 2026)
 
-Memiliki pengalaman praktis dalam pengembangan dan pemeliharaan perangkat lunak, termasuk masa magang di Diskominfo Kota Cimahi dalam pemeliharaan kode sumber dan refaktorisasi sistem. Pada tugas akhir (skripsi), saya sukses membangun aplikasi web fullstack terintegrasi dengan model machine learning menggunakan FastAPI dan algoritma K-Means untuk segmentasi pelanggan berbasis RFM.
+Lulusan S1 Teknik Informatika yang berpengalaman dalam pemeliharaan aplikasi web,
+integrasi REST API, dan pengolahan data. Terbiasa bekerja teliti, terstruktur,
+dan berorientasi pada penyelesaian masalah.
 
-Kombinasi latar belakang teknis yang solid (software engineering) serta pemahaman alur sistem membuat saya mampu menjembatani kebutuhan bisnis dan teknis secara efektif. Siap berkontribusi dan memberikan dampak positif bagi perusahaan sebagai bagian dari tim IT yang dinamis.
+📍 Bandung, Jawa Barat
+💼 Open to work: Junior Web Developer, Software Maintenance
 
-📍 Bandung, Indonesia
-🛠️ informatics enginer S1
+## 🛠 Tech Stack
 
-<!--## Tech Stack
+- **Frontend:** Vue.js, Nuxt.js, JavaScript, HTML5, CSS3, Tailwind CSS, Pinia
+- **Backend:** Laravel, Lumen, FastAPI, REST API
+- **Database:** MySQL, PostgreSQL
+- **Data:** Python, Pandas, NumPy, Scikit-learn
+- **Tools:** Git, GitHub, Postman, Figma, Draw.io, VS Code
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)-->
+## 💼 Pengalaman
 
-## Project Unggulan
+**Software Maintenance (Magang)**, Diskominfo Pemerintah Kota Cimahi
+Agustus 2025 – Oktober 2025
+- Refactoring operasi CRUD dengan Repository Pattern pada aplikasi berbasis Nuxt.js dan Lumen
+- Integrasi frontend dan backend melalui REST API (Axios/Fetch)
+- Pengelolaan state aplikasi dengan Pinia
 
-### 🔹 [Customer Segmentation: RFM & K-Means](https://github.com/Zaidanidzhar/Segmentation-Cust-apk)
-Aplikasi web untuk segmentasi pelanggan dari data transaksi toko online. Laravel menangani antarmuka dan data, sedangkan proses machine learning berjalan di layanan FastAPI terpisah. Hasilnya berupa 4 segmen pelanggan (Champions, Loyal, At Risk, Hibernating) yang ditampilkan di dashboard.
-**Stack:** Laravel 12, FastAPI, scikit-learn, pandas, SQLite/MySQL, Tailwind CSS
+## 🚀 Proyek Unggulan
 
-### 🔹 [POS Sederhana (Kasir Mini)](https://github.com/Zaidanidzhar/java-project)
-Aplikasi kasir berbasis Java dengan login multi-role (admin dan kasir), manajemen produk, transaksi, cetak struk otomatis, dan laporan penjualan.
-**Stack:** Java, NetBeans, MySQL
+### [Customer Segmentation: RFM & K-Means](https://github.com/Zaidanidzhar/Segmentation-Cust-apk)
+Aplikasi web segmentasi pelanggan untuk industri konveksi (proyek skripsi).
+610 transaksi dari 322 pelanggan dikelompokkan menjadi 4 segmen
+(Silhouette Score 0.5438, Davies-Bouldin Index 0.5193).
+`Laravel` `FastAPI` `Scikit-learn` `MySQL`
 
-<!--## Yang Sedang Saya Pelajari
+## 🎓 Pendidikan
 
-<!-- TODO: isi dengan hal yang benar-benar sedang kamu pelajari, contoh: 
-- Membuat REST API yang rapi dengan dokumentasi
-- Deployment aplikasi web
-- Testing otomatis-->
+S1 Teknik Informatika, STMIK Mardira Indonesia (Lulus 2026, IPK 3.52)
 
-## Mari Terhubung
+## 📫 Kontak
 
+[![Gmail](mailto:idzharzaidan04@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaidan-idzharulhaq/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zaidanidz/)
 <!-- TODO: tambahkan email jika ingin dicantumkan -->
