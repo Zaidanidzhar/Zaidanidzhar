@@ -39,7 +39,7 @@ S1 Teknik Informatika, STMIK Mardira Indonesia (Lulus 2026, IPK 3.52)
 
 ## 📫 Kontak
 
-[![Gmail](mailto:idzharzaidan04@gmail.com)
+[Email](mailto:idzharzaidan04@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaidan-idzharulhaq/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zaidanidz/)
 <!-- TODO: tambahkan email jika ingin dicantumkan -->
