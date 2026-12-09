@@ -7,7 +7,6 @@ integrasi REST API, dan pengolahan data. Terbiasa bekerja teliti, terstruktur,
 dan berorientasi pada penyelesaian masalah.
 
 📍 Bandung, Jawa Barat
-💼 Open to work: Junior Web Developer, Software Maintenance
 
 ## 🛠 Tech Stack
 
